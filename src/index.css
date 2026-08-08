@@ -11,3 +11,89 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.App {
+  background-color:  #404040;
+  width: 100%;
+  height: 100vh;
+  /* height: max-content; */
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.head {
+  color: whitesmoke;
+  align-items: flex-start;
+  text-align: left;
+  font-size: 45pt;
+  /* border: 1px rgb(204, 25, 165) solid; */
+  margin: 0px auto;
+  padding: 20px;
+}
+
+input {
+  padding: 5px;
+  border: 1px darkseagreen solid;
+  margin: 3px auto;
+  font-size: larger;
+  width: 20%;
+  height: 40px;
+  border-radius: 4px;
+}
+.btn {
+  padding: 4px;
+  margin: 3px auto;
+  border-radius: 4px;
+  width: 21%;
+  height: 50px;
+  font-size: larger;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  background-color: deepskyblue;
+  color: #404040;
+}
+.box {
+  border-radius: 5px;
+  background-color: aliceblue;
+  height: 70vh;
+  width: 80%;
+  padding: 3px;
+  margin: auto;
+}
+.cont {
+  margin: auto;
+  width: max-content;
+  border: 1px palevioletred solid;
+  display: flex;
+}
+.rescont {
+  display: flex;
+  margin: auto;
+  border: 1px greenyellow solid;
+  background-color: aliceblue;
+  width: max-content;
+}
+.cell {
+  border-radius:50%;
+  background-color: palevioletred;
+  width: 50px;
+  height: 50px;
+  margin: 3px;
+}
+
+.cell:hover{
+  background-color: rgb(235, 122, 160);
+  /* border: 1px royalblue inset; */
+}
+.cellblock {
+  border-radius:50%;
+  background-color: rgb(74, 56, 64);
+  width: 50px;
+  height: 50px;
+  margin: 3px;
+}
+.cellrotten {
+  border-radius:50%;
+  background-color: rgb(117, 236, 20);
+  width: 50px;
+  height: 50px;
+  margin: 3px;
+}
